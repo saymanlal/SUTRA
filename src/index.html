@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SUTRA Browser</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="animated-bg"></div>
+
+<div class="browser">
+
+  <!-- TITLEBAR -->
+  <div class="titlebar">
+    <div class="logo">SUTRA</div>
+    <div id="currentSite" class="current-site"></div>
+    <div class="secure-indicator">
+      <span class="dot"></span> Secure
+    </div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs-bar">
+    <div class="tabs" id="tabsContainer"></div>
+    <button class="new-tab-btn" id="newTabBtn">+</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="nav-group">
+      <button class="nav-btn" id="backBtn" disabled>◀</button>
+      <button class="nav-btn" id="forwardBtn" disabled>▶</button>
+      <button class="nav-btn" id="reloadBtn">⟳</button>
+      <button class="nav-btn" id="homeBtn">⌂</button>
+    </div>
+
+    <div class="url-container">
+      <input type="text" id="urlInput" placeholder="Search or enter URL">
+      <button id="goBtn">Go</button>
+    </div>
+
+    <div class="nav-group">
+      <button class="nav-btn" id="bookmarkBtn">★</button>
+      <button class="nav-btn" id="menuBtn">☰</button>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div class="home-screen active" id="homeScreen">
+    <div class="home-center">
+      <h1>SUTRA</h1>
+      <p>Secure Unified Technical Rendering Architecture</p>
+
+      <div class="home-search">
+        <input type="text" id="homeSearchInput" placeholder="Search or enter URL">
+        <button id="homeSearchBtn">Go</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIDE PANEL -->
+  <div class="side-panel" id="sidePanel">
+    <div class="panel-header">
+      <span id="panelTitle">Menu</span>
+      <button id="closePanelBtn">✕</button>
+    </div>
+    <div id="panelContent" class="panel-content"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    SUTRA Browser © 2026
+  </div>
+
+</div>
+
+<script src="renderer.js"></script>
+</body>
+</html>
